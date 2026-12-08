@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-systemd-mount — mount CLI.
 //!
 //! Commands:
