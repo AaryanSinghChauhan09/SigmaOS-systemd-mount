@@ -1,10 +1,11 @@
-// Integration test for SigmaOS-systemd-mount
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use systemd_mount as _;
+use systemd_mount::{escape_mount_path, mount_unit_name};
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn mount_unit_name_escapes_path_slashes() {
+    // Arrange & Act & Assert
+    assert_eq!(escape_mount_path("/var/lib/sigmaos"), "var-lib-sigmaos");
+    assert_eq!(mount_unit_name("/var/lib/sigmaos"), "var-lib-sigmaos.mount");
 }
