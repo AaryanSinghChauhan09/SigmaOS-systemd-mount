@@ -1,6 +1,6 @@
 ---
 name: sigmaos-systemd-mount-maintenance
-description: Maintain SigmaOS-systemd-mount (system): systemd mount
+description: "Maintain SigmaOS-systemd-mount (system): systemd mount"
 ---
 
 # SigmaOS-systemd-mount Maintenance & Parity Skill
