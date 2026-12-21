@@ -3,7 +3,7 @@ name = "SigmaOS-systemd-mount"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "systemd mount"
+description = "SigmaOS-systemd-mount — Init System component for SigmaOS."
 upstream = []
 
 [contract]
