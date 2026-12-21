@@ -7,7 +7,7 @@ description = "mount unit management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-systemd-mount"]
 depends_on = []
 
 [maturity]
