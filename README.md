@@ -1,6 +1,6 @@
 # SigmaOS-systemd-mount
 
-- **Description:** SigmaOS-systemd-mount — Init System component for SigmaOS.
+- **Description:** mount unit management
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~568 non-empty LOC
 - **Tests:** `tests/` present
