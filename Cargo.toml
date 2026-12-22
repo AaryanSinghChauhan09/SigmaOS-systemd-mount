@@ -3,7 +3,7 @@ name = "SigmaOS-systemd-mount"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS systemd-mount component - init_system"
+description = "mount unit management"
 
 [lib]
 name = "systemd_mount"
