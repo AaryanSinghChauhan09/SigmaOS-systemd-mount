@@ -4,7 +4,7 @@ systemd mount
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-systemd-mount`
 - **Maturity:** Implemented
 - **Language:** rust
 
