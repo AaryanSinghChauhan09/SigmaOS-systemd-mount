@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: mount unit management
- mount unit management
+ SigmaOS component: mount unit management
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
